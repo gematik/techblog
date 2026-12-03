@@ -1,7 +1,7 @@
 ---
 layout: post
 title: OIDC TLS Client Authentication with Spring Boot
-date: 2026-11-26 12:00:00 +0200
+date: 2026-12-03 12:00:00 +0200
 author: Nico Mattfeld
 categories: tech
 tags: OIDC, Spring-Boot, TLS client authentication
